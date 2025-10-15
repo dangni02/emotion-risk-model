@@ -1,0 +1,33 @@
+# 모델 파일 (용량이 커서 별도 관리)
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# 주피터 노트북 체크포인트
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 테스트 결과
+results.json
+output/
+logs/

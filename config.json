@@ -1,0 +1,44 @@
+{
+  "model_info": {
+    "name": "돌봄로봇 감정 분석 모델",
+    "version": "1.0",
+    "base_model": "monologg/koelectra-base-v3-discriminator",
+    "framework": "PyTorch + Transformers",
+    "task": "감정 분류 (7-class classification)"
+  },
+  "training_info": {
+    "epochs": 3,
+    "batch_size": 32,
+    "learning_rate": 2e-5,
+    "optimizer": "AdamW",
+    "max_length": 128,
+    "train_test_split": 0.8
+  },
+  "data_info": {
+    "datasets": [
+      "train_clean.csv",
+      "elderly_emotion_all_clean.csv",
+      "daejeon_junggu_emotion_risk.csv"
+    ],
+    "total_samples": "통합 데이터셋",
+    "preprocessing": "결측치 제거, 레이블 통일"
+  },
+  "labels": {
+    "0": "분노",
+    "1": "불안",
+    "2": "행복",
+    "3": "슬픔",
+    "4": "놀람",
+    "5": "상처",
+    "6": "중립"
+  },
+  "risk_mapping": {
+    "분노": "high",
+    "불안": "high",
+    "행복": "low",
+    "슬픔": "medium",
+    "놀람": "medium",
+    "상처": "high",
+    "중립": "low"
+  }
+}

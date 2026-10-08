@@ -331,7 +331,3 @@ print(high_risk_df[['text', 'emotion', 'confidence']])
 ```
 
 ---
-
-
-
-**Made with ❤️ for 돌봄로봇 프로젝트**
